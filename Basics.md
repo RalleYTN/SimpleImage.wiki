@@ -27,3 +27,19 @@ try(InputStream inputStream = this.getClass().getClassLoader().getResourceAsStre
 	exception.printStackTrace();
 }
 ```
+
+# Writing images
+
+# Converting between SimpleImage & `BufferedImage`
+
+# JavaFX
+
+# Screenshots
+
+# The `show` method
+
+# The methods `combine` and `mix`
+
+# Clipboard 
+
+# Mapping images with the `Atlas` class
