@@ -10,7 +10,7 @@ The width and height of the new image must be bigger than zero.
 Example:
 ```java
 SimpleImage orig = new SimpleImage("myImage.jpg");
-SimpleImage scaled = orig.scale(600, 289);
+SimpleImage scaled = orig.scale(600, 289, SimpleImge.SCALE_NEAREST_NEIGHBOUR);
 ```
 
 Original:  
@@ -30,7 +30,7 @@ The width and height of the new image must be bigger than zero.
 Example:
 ```java
 SimpleImage orig = new SimpleImage("myImage.jpg");
-SimpleImage scaled = orig.scaleToFit(600, 600);
+SimpleImage scaled = orig.scaleToFit(600, 600, SimpleImge.SCALE_NEAREST_NEIGHBOUR);
 ```
 
 Original:  
@@ -48,7 +48,7 @@ The parameters of this method are the factor by wich the image should be scaled 
 Example:
 ```java
 SimpleImage orig = new SimpleImage("myImage.jpg");
-SimpleImage scaled = orig.scaleByFactor(2.0F);
+SimpleImage scaled = orig.scaleByFactor(2.0F, SimpleImge.SCALE_NEAREST_NEIGHBOUR);
 ```
 
 Original:  
