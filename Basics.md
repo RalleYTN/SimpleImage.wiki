@@ -1,4 +1,4 @@
-# Reading images
+## Reading images
 You can read images by calling the correct constructors of `SimpleImage`.
 
 The `SimpleImage(int[][])` constructor takes in a two dimensional integer array.
@@ -28,18 +28,61 @@ try(InputStream inputStream = this.getClass().getClassLoader().getResourceAsStre
 }
 ```
 
-# Writing images
+## Writing images
+Writing images is simple. You just have to give the `OutputStream` instance on which the image should be written to the `SimpleImage.write(OutputStream,String,int)` method.
+If you have a JPEG you should also specify the color model and format.
 
-# Converting between SimpleImage & `BufferedImage`
+Example:
+```java
+SimpleImage image = new SimpleImage(400, 400);
+image.paint(graphics -> {
+	graphics.setColor(Color.RED);
+	graphics.fillRect(20, 20, 60, 60);
+	graphics.setColor(Color.BLUE);
+	graphics.drawString("My Image", 100, 100):
+});
+File outputFile = new File("myImage.png");
 
-# JavaFX
+try(FileOutputStream outputStream = new FileOutputStream(outputFile)) {
 
-# Screenshots
+	image.write(outputStream, "PNG", BufferedImage.TYPE_INT_ARGB);
 
-# The `show` method
+} catch(IOException exception) {
 
-# The methods `combine` and `mix`
+	exception.printStackTrace();
+}
+```
 
-# Clipboard 
+## Converting a `SimpleImage` to a Java object
+There are several methods that allow you to manipulate the image data outside of SimpleImage.
+One of them is `SimpleImage.toBufferedImage(int)`. This method converts the `SimpleImage` instance into a `BufferedImage` with the given color model.
 
-# Mapping images with the `Atlas` class
+It is also possible to get the binary data of the image directly with `SimpleImage.toBinary(int)`.
+
+If you want the binary data of the image encoded in Base64, you can call `SimpleImage.toBase64(int)`.
+
+Example:
+```java
+SimpleImage image = new SimpleImage(400, 400);
+image.paint(graphics -> {
+	graphics.setColor(Color.RED);
+	graphics.fillRect(20, 20, 60, 60);
+	graphics.setColor(Color.BLUE);
+	graphics.drawString("My Image", 100, 100):
+});
+
+JFrame frame = new JFrame();
+frame.add(new JLabel(new ImageIcon(image.toBufferedImage())));
+frame.pack();
+frame.setLocatioonRelativeTo(null);
+frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+frame.setVisible(true);
+```
+
+## JavaFX
+For JavaFX support you have to have the `simple-image-fx_vX.X.X.jar` in your class path.
+The only difference to the core library is that you have to use `SimpleImageFX` instead of `SimpleImage`.
+
+## The `show` method
+The show method creates a window with the image instance that called it in it.
+This only serves debugging purposes. I thought it was annoying to always code a `JFrame` in order to test filters and stuff, so I just added this method.
