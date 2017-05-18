@@ -1,27 +1,12 @@
-1. [The thought behind SimpleImage]()
-1. Basics
-	1. [Reading images]()
-	1. [Writing images]()
-	1. [The `show()` method]()
-	1. [Converting Java objects to SimpleImage objects]()
-	1. [Converting SimpleImage objects to Java objects]()
-	1. [Screenshots]()
-	1. [Clipboard functionality]()
-	1. [Combining/Mixing two images]()
-1. Scaling
-	1. [Absolute scaling]()
-	1. [Scale to fit]()
-	1. [Scale by factor]()
-1. [Rotating]()
-1. [Filtering]()
-	1. [Grayscale filters]()
-	1. [Brightness filter]()
-	1. [Contrast filter]()
-	1. [Invert alpha filter]()
-	1. [Invert color filter]()
-	1. [Monochrome filter]()
-	1. [Convolution filters]()
-1. [Mapping images with `Atlas`]()
-1. [The `ColorUtils` class]()
-1. [JavaFX support]()
+Welcome to the SImpleImage wiki!  
+You will find a guide on how to use the library on the pages below.
+
+## Contents
+1. [The thought behind SimpleImage](https://github.com/RalleYTN/SimpleImage/wiki/The-thought-behind-SimpleImage)
+1. [Basics](https://github.com/RalleYTN/SimpleImage/wiki/Basics)
+1. [Scaling images](https://github.com/RalleYTN/SimpleImage/wiki/Scaling-images)
+1. [Rotating images](https://github.com/RalleYTN/SimpleImage/wiki/Rotating-images)
+1. [Filtering images](https://github.com/RalleYTN/SimpleImage/wiki/Filtering-images)
+1. [The `ColorUtils` class](https://github.com/RalleYTN/SimpleImage/wiki/The-ColorUtils-class)
+1. [JavaFX support](https://github.com/RalleYTN/SimpleImage/wiki/JavaFX-support)
 	
