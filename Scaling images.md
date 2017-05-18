@@ -14,10 +14,10 @@ SimpleImage scaled = orig.scale(600, 289);
 ```
 
 Original:
-[Original](images/orig.jpg)
+![Original](images/orig.jpg)
 
 Scaled:
-[Scaled](images/absolute-scaled.jpg)
+![Scaled](images/absolute-scaled.jpg)
 
 # Scale to fit
 
