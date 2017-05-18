@@ -1,4 +1,3 @@
-# Guide
 1. [The thought behind SimpleImage]()
 1. Basics
 	1. [Reading images]()
