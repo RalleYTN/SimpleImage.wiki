@@ -13,10 +13,10 @@ SimpleImage orig = new SimpleImage("myImage.jpg");
 SimpleImage scaled = orig.scale(600, 289);
 ```
 
-Original:
+Original:  
 ![Original](images/orig.jpg)
 
-Scaled:
+Scaled:  
 ![Scaled](images/absolute-scaled.jpg)
 
 # Scale to fit
