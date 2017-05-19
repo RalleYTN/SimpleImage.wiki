@@ -1,4 +1,4 @@
-Welcome to the SImpleImage wiki!  
+Welcome to the SimpleImage wiki!  
 You will find a guide on how to use the library on the pages below.
 
 ## Contents
